@@ -12,7 +12,7 @@ from werkzeug.security import check_password_hash, generate_password_hash
 
 app = Flask(__name__)
 app.config.update(
-    SECRET_KEY=os.environ.get("SECRET_KEY"),
+    SECRET_KEY=os.getenv("SECRET_KEY"),
     PERMANENT_SESSION_LIFETIME=timedelta(days=7),   
     SESSION_REFRESH_EACH_REQUEST=False,
 )
